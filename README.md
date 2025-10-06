@@ -16,10 +16,11 @@ Each screen is optimized for readability and simplicity.
 - Added a **basic search/filter** feature (by caption text)
 
 ## How to Run the App
-- Option 1: Install apk file
 
-- Option 2: Clone the Repository
+- Clone the Repository
 ```bash
 git clone https://github.com/Gourav124/My-Gallery.git
-cd MyGallery
+cd MyGallery 
+cd android
+run command:npx react-native run-android
 
